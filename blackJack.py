@@ -69,3 +69,4 @@ def play_game():
 
 while input("do you wanna play game of blackJack? (type 'y' for yes and 'n' for no)") == "y" :
     play_game()
+
